@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyBuddy</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="brand"><div class="logo">S</div><div><h1>StudyBuddy</h1><p>Your AI study assistant</p></div></div>
+    <div class="tools"><div class="sw" id="sw"></div><button id="th" class="ic" title="Light / dark">🌙</button></div>
+  </div>
+  <nav><button id="t1" class="on">💬 Chat</button><button id="t2">📄 My notes</button></nav>
+</header>
+
+<main>
+  <!-- Chat tab -->
+  <div id="chat" class="tab on"><div class="card">
+    <div class="bar">
+      <label class="sl"><input type="checkbox" id="use"> Use my notes <span id="cnt"></span></label>
+      <button id="nc" class="g">＋ New chat</button>
+    </div>
+    <div id="log"></div>
+    <form id="f"><input id="q" type="text" placeholder="Ask anything…" autocomplete="off"><button id="go" class="p">Send ➤</button></form>
+  </div></div>
+
+  <!-- Notes tab -->
+  <div id="notes" class="tab">
+    <section class="card">
+      <h2>Add your notes</h2><p class="sub">PDF, text or Markdown files. They are stored in the database.</p>
+      <label class="drop" id="dz"><input id="files" type="file" accept=".pdf,.txt,.md" multiple><b>📥</b>Drop files here or tap to choose<div id="fn" class="st"></div></label>
+      <p class="sub" style="margin-top:14px">Or paste text</p>
+      <textarea id="paste" placeholder="Paste lecture notes here"></textarea>
+      <div class="btns"><button id="add" class="p">⬆ Add to notes</button></div>
+      <div id="ust" class="st"></div>
+      <div id="docs" class="docs"></div>
+    </section>
+    <section class="card">
+      <h2>Quiz me</h2><p class="sub">Practice questions generated from your notes.</p>
+      <div class="row"><input id="topic" type="text" placeholder="Topic or chapter"><input id="n" type="number" value="5" min="1" max="10"></div>
+      <button id="qz" class="p">✨ Generate quiz</button>
+      <div id="qo"></div>
+    </section>
+  </div>
+</main>
+<div id="toast" class="toast" hidden></div>
+<script src="js/app.js"></script>
+</body>
+</html>
